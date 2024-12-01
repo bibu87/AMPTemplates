@@ -67,7 +67,7 @@
       "ParamFieldName": "ServerBranch",
       "DefaultValue": "public",
       "EnumValues": {
-          "none": "Default",
+          "public": "Default",
           "classic": "Classic S4",
           "sdktest": "SDK Test"
       }
