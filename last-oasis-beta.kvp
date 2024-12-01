@@ -35,7 +35,7 @@ App.ExecutableLinux=920720/Mist/Binaries/Linux/MistServer-Linux-Shipping
 App.WorkingDir=920720
 App.LinuxCommandLineArgs=Mist 
 App.WindowsCommandLineArgs=
-App.CommandLineArgs={{$PlatformArgs}} -force_steamclient_link -SteamDedicatedServerAppId=903950 -messaging -NoLiveServer -EnableCheats -noeac -noupnp -log -backendapiurloverride="backend.last-oasis.com" -slots={{$MaxUsers}} -port={{$ApplicationPort1}} -QueryPort={{$ApplicationPort2}} -OverrideConnectionAddress='{{$ServerIP}}' {{$FormattedArgs}}
+App.CommandLineArgs={{$PlatformArgs}} -force_steamclient_link -SteamDedicatedServerAppId=903950 -messaging -NoLiveServer -EnableCheats -noeac -noupnp -log -backendapiurloverride="backend.last-oasis.com" -slots={{$MaxUsers}} -port={{$ApplicationPort1}} -QueryPort={{$ApplicationPort2}} -OverrideConnectionAddress={{$ServerIP}} {{$FormattedArgs}}
 App.UseLinuxIOREDIR=False
 App.AppSettings={}
 App.EnvironmentVariables={"LD_LIBRARY_PATH":"./linux64:%LD_LIBRARY_PATH%","SteamAppId":"903950"}
