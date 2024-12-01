@@ -1,4 +1,4 @@
-Meta.DisplayName=Last Oasis
+Meta.DisplayName=Last Oasis (Main)
 Meta.Description=Last Oasis Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -26,7 +26,7 @@ Meta.ReleaseNotes=
 Meta.BreakingReleaseNotes=
 Meta.AppConfigId=7e924ac7-911d-481a-8d56-e34e3f12a78a
 Meta.ImportableExtensions=[]
-App.DisplayName=Last Oasis
+App.DisplayName=Last Oasis (Main)
 App.RootDir=./last-oasis/
 App.BaseDirectory=./last-oasis/920720/
 App.SteamWorkshopDownloadLocation=
