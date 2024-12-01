@@ -77,9 +77,10 @@
       "Subcategory": "Server:dns:1",
       "Description": "Sets the server IP for clients",
       "Keywords": "server,ip",
-      "FieldName": "ServerIP",
+      "FieldName": "$ServerIP",
+      "IncludeInCommandLine": true,
       "InputType": "text",
-      "ParamFieldName": "ServerIP",
-      "DefaultValue": "{{PublicIP}}"
+      "ParamFieldName": "serverip",
+      "DefaultValue": ""
   }
 ]
