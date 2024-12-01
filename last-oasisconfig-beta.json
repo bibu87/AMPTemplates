@@ -80,7 +80,7 @@
       "FieldName": "$ServerIP",
       "IncludeInCommandLine": true,
       "InputType": "text",
-      "ParamFieldName": "serverip",
+      "ParamFieldName": "OverrideConnectionAddress",
       "DefaultValue": ""
   }
 ]
