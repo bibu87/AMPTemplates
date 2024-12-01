@@ -65,7 +65,7 @@
       "FieldName": "ServerBranch",
       "InputType": "enum",
       "ParamFieldName": "ServerBranch",
-      "DefaultValue": "public",
+      "DefaultValue": "classic",
       "EnumValues": {
           "classic": "Classic S4",
           "sdktest": "SDK Test"
