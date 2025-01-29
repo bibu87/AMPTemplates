@@ -89,7 +89,6 @@
       "Subcategory": "Server:dns:1",
       "Description": "Custom arguments to run Last Oasis",
       "Keywords": "command,arguments,steam,custom",
-      "FieldName": "$CustomLOArgs",
       "IncludeInCommandLine": true,
       "InputType": "text",
       "DefaultValue": ""
