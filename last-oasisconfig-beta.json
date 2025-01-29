@@ -93,6 +93,6 @@
       "ParamFieldName": "GameMode",
       "IncludeInCommandLine": true,
       "InputType": "text",
-      "DefaultValue": ""
+      "DefaultValue": "/Game/Mist/Logic/Game/OasisGameMode.OasisGameMode_C"
   }
 ]
