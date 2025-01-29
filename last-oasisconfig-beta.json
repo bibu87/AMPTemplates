@@ -84,11 +84,13 @@
       "DefaultValue": ""
   },
   {
-      "DisplayName": "Custom Args",
+      "DisplayName": "Game Mode",
       "Category": "Last Oasis:stadia_controller",
       "Subcategory": "Server:dns:1",
-      "Description": "Custom arguments to run Last Oasis",
+      "Description": "Custom GameMode class to run",
       "Keywords": "command,arguments,steam,custom",
+      "FieldName": "$GameMode",
+      "ParamFieldName": "GameMode",
       "IncludeInCommandLine": true,
       "InputType": "text",
       "DefaultValue": ""
