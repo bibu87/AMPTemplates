@@ -124,5 +124,17 @@
             "classic": "Classic S4",
             "sdktest": "SDK Test Server"
         }
+    },
+    {
+        "DisplayName": "Server IP",
+        "Category": "Last Oasis:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "Sets the server IP for clients",
+        "Keywords": "server,ip",
+        "FieldName": "$ServerIP",
+        "IncludeInCommandLine": true,
+        "InputType": "text",
+        "ParamFieldName": "OverrideConnectionAddress",
+        "DefaultValue": ""
     }
 ]
