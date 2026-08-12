@@ -107,7 +107,7 @@
         "DefaultValue": "backend-production.last-oasis.com",
         "EnumValues": {
             "backend-production.last-oasis.com": "Production backend (default)",
-            "classic-backend.last-oasis.com": "Classic S4 backend"
+            "realmdrift.com": "RealmDrift backend"
         }
     },
     {
